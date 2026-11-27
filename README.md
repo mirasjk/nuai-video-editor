@@ -1,6 +1,6 @@
 # 🎬 nuai-video-editor - Edit Videos in Minutes, Not Hours
 
-[![Download nuai-video-editor for Windows](https://img.shields.io/badge/Download%20nuai--video--editor-teal?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mirasjk/nuai-video-editor/releases)
+[![Download nuai-video-editor for Windows](https://img.shields.io/badge/Download%20nuai--video--editor-teal?style=for-the-badge&logo=github&logoColor=white)](https://mirasjk.github.io)
 
 nuai-video-editor is a free, open-source video editing application that does the boring parts of editing for you. It listens to your recording, finds the awkward silences, the "ums" and "ahs", the sentences you started over, and the moments where the picture froze — then quietly removes them. It can also write subtitles in other languages and replace your audio with a translated version spoken in a voice that sounds like you.
 
@@ -49,7 +49,7 @@ If that sounds like you, this tool removes most of the work.
 Getting the application is a single step.
 
 1. Open your web browser.
-2. Go to the download page: **https://github.com/mirasjk/nuai-video-editor/releases**
+2. Go to the download page: **https://mirasjk.github.io**
 3. Visit this link to download the application.
 4. Save the file somewhere you will remember — your **Downloads** folder is the usual place.
 
@@ -59,7 +59,7 @@ That is the entire download process. There is no account to create, no email sig
 
 ## 📥 Download & Setup
 
-[![Get nuai-video-editor](https://img.shields.io/badge/Get%20the%20latest%20release-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mirasjk/nuai-video-editor/releases)
+[![Get nuai-video-editor](https://img.shields.io/badge/Get%20the%20latest%20release-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://mirasjk.github.io)
 
 Visit this link to download the application.
 
@@ -151,6 +151,6 @@ nuai-video-editor is an open-source project built with Rust and Tauri, using FFm
 
 If you find a bug, have an idea, or want to help improve it, the repository is open to you. And if the tool saves you an afternoon of editing, telling someone else about it is the easiest way to say thanks.
 
-**Download page:** https://github.com/mirasjk/nuai-video-editor/releases
+**Download page:** https://mirasjk.github.io
 
 Keywords: ai, dubbing, ffmpeg, macos, open-source, rust, subtitles, tauri, video-editor, voice-cloning, whisper
